@@ -1,5 +1,12 @@
 ## Unreleased
-[full changelog](http://github.com/sue445/gitpanda_fetcher/compare/v1.0.3...main)
+[full changelog](http://github.com/sue445/gitpanda_fetcher/compare/v1.0.4...main)
+
+## [v1.0.4](https://github.com/sue445/gitpanda_fetcher/releases/tag/v1.0.4)
+[full changelog](http://github.com/sue445/gitpanda_fetcher/compare/v1.0.3...v1.0.4)
+
+* [CVE-2026-56852] Bump golang.org/x/text from 0.32.0 to 0.39.0
+  * https://github.com/sue445/gitpanda_fetcher/pull/77
+* Update dependencies
 
 ## [v1.0.3](https://github.com/sue445/gitpanda_fetcher/releases/tag/v1.0.3)
 [full changelog](http://github.com/sue445/gitpanda_fetcher/compare/v1.0.2...v1.0.3)
